@@ -1,5 +1,7 @@
 We have implemented two different approaches to car detection and counting in this repository.
 
+---
+
 # Approach A: Reference Points
 To use this approach with the default configuration simply run
 ```  
@@ -16,6 +18,8 @@ This will start the camera and take the first image for setting of reference Poi
 | --fromfile   | -f | str   | -                 | ```''```   | File from which the videoframes are being read. If ```''``` The camera is used as input | no |
 | --lanepoints   | -p | int   | [```1```, ```2```] | ```2```   | number of points to reference a lane | no |
 | --lanes   | -l | int   | [```1```, ```10```] | ```2```   | number of lanes in the video | no |
+
+---
 
 # Approach B: Similarity
 To use this approach simply run
