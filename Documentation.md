@@ -16,8 +16,8 @@ This will start the camera and take the first image for setting of reference Poi
 | ------------- | ------------- | ----- | -----| -----| -----| -----|
 | --confidence | -c | float | ```0``` - ```1``` | ```0.47``` | confidence level at which a detection is being counted | no |
 | --fromfile   | -f | str   | -                 | ```''```   | File from which the videoframes are being read. If ```''``` The camera is used as input | no |
-| --lanepoints   | -p | int   | [```1```, ```2```] | ```2```   | number of points to reference a lane | no |
-| --lanes   | -l | int   | [```1```, ```10```] | ```2```   | number of lanes in the video | no |
+| --lanepoints   | -p | int   | ```1``` - ```2``` | ```2```   | number of points to reference a lane | no |
+| --lanes   | -l | int   | ```1``` - ```10``` | ```2```   | number of lanes in the video | no |
 
 ---
 
