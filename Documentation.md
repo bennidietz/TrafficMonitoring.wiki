@@ -3,7 +3,7 @@ We have implemented two different approaches to car detection and counting in th
 ---
 
 # Approach A: Reference Points
-To use this approach with the default configuration checkout the branch "refPointsRoundabout" and run the following command
+To use this approach with the default configuration simply run the following command
 ```  
 python  car_detection_refPoints.py
 ```
@@ -23,7 +23,7 @@ This will start the camera and take the first image for setting of reference Poi
 ---
 
 # Approach B: Similarity
-To use this approach checkout the branch "main" and run the following command
+To use this approach simply run the following command
 ```  
 python  car_detection_similarity.py
 ```
